@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.5.1 (Python 3.12.10 on win32)" generated="2026-11-28T00:19:13.452197" rpa="false" schemaversion="5">
+<suite id="s1" name="Login" source="C:\PythonProject\Robot_GUI\TestCases\login.robot">
+<test id="s1-t1" name="Verify Login Functionality" line="11">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:19:14.037365" level="INFO">Opening browser 'chrome' to base url 'https://www.amazon.in/'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-11-28T00:19:14.036875" elapsed="5.521471"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-11-28T00:19:19.559344" elapsed="0.026004"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-11-28T00:19:24.587382" level="INFO">Slept 5 seconds.</msg>
+<arg>5s</arg>
+<doc>Pauses execution for the given time.</doc>
+<status status="PASS" start="2026-11-28T00:19:19.586345" elapsed="5.001037"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:19:24.588382" level="INFO">Typing text 'iphone 18 pro max' into text field 'Id=twotabsearchtextbox'.</msg>
+<arg>Id=twotabsearchtextbox</arg>
+<arg>iphone 18 pro max</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T00:19:24.587382" elapsed="0.159305"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-11-28T00:19:29.747199" level="INFO">Slept 5 seconds.</msg>
+<arg>5s</arg>
+<doc>Pauses execution for the given time.</doc>
+<status status="PASS" start="2026-11-28T00:19:24.746687" elapsed="5.000512"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-11-28T00:19:29.748200" level="INFO">Clicking element 'id=nav-search-submit-button'.</msg>
+<arg>id=nav-search-submit-button</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-11-28T00:19:29.747199" elapsed="2.392102"/>
+</kw>
+<kw name="Close All Browsers" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2026-11-28T00:19:32.140301" elapsed="3.007473"/>
+</kw>
+<status status="PASS" start="2026-11-28T00:19:14.034344" elapsed="21.113430"/>
+</test>
+<status status="PASS" start="2026-11-28T00:19:13.454192" elapsed="21.693582"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Login" id="s1" pass="1" fail="0" skip="0">Login</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
