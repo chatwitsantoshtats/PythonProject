@@ -19,7 +19,8 @@ pipeline{
       steps{
         bat '''
          cd /d "%WORKSPACE%\\Robot_API_Project\\testsr"
-        start "FlaskApp" /B python New_app.py'''
+        start "FlaskApp" /B python New_app.py
+        '''
       }
     }
 
