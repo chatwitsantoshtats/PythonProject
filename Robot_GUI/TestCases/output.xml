@@ -1,50 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<robot generator="Robot 7.5.1 (Python 3.12.10 on win32)" generated="2026-11-28T00:19:13.452197" rpa="false" schemaversion="5">
+<robot generator="Robot 7.5.1 (Python 3.12.10 on win32)" generated="2026-11-28T19:03:57.679248" rpa="false" schemaversion="5">
 <suite id="s1" name="Login" source="C:\PythonProject\Robot_GUI\TestCases\login.robot">
 <test id="s1-t1" name="Verify Login Functionality" line="11">
 <kw name="Open Browser" owner="SeleniumLibrary">
-<msg time="2026-11-28T00:19:14.037365" level="INFO">Opening browser 'chrome' to base url 'https://www.amazon.in/'.</msg>
+<msg time="2026-11-28T19:03:58.305724" level="INFO">Opening browser 'chrome' to base url 'https://www.amazon.in/'.</msg>
 <arg>${URL}</arg>
 <arg>${BROWSER}</arg>
 <doc>Opens a new browser instance to the optional ``url``.</doc>
-<status status="PASS" start="2026-11-28T00:19:14.036875" elapsed="5.521471"/>
+<status status="PASS" start="2026-11-28T19:03:58.305724" elapsed="6.258291"/>
 </kw>
 <kw name="Maximize Browser Window" owner="SeleniumLibrary">
 <doc>Maximizes current browser window.</doc>
-<status status="PASS" start="2026-11-28T00:19:19.559344" elapsed="0.026004"/>
+<status status="PASS" start="2026-11-28T19:04:04.564015" elapsed="0.055000"/>
 </kw>
 <kw name="Sleep" owner="BuiltIn">
-<msg time="2026-11-28T00:19:24.587382" level="INFO">Slept 5 seconds.</msg>
+<msg time="2026-11-28T19:04:09.620885" level="INFO">Slept 5 seconds.</msg>
 <arg>5s</arg>
 <doc>Pauses execution for the given time.</doc>
-<status status="PASS" start="2026-11-28T00:19:19.586345" elapsed="5.001037"/>
+<status status="PASS" start="2026-11-28T19:04:04.620014" elapsed="5.000871"/>
 </kw>
 <kw name="Input Text" owner="SeleniumLibrary">
-<msg time="2026-11-28T00:19:24.588382" level="INFO">Typing text 'iphone 18 pro max' into text field 'Id=twotabsearchtextbox'.</msg>
+<msg time="2026-11-28T19:04:09.620885" level="INFO">Typing text 'iphone 18 pro max' into text field 'Id=twotabsearchtextbox'.</msg>
 <arg>Id=twotabsearchtextbox</arg>
 <arg>iphone 18 pro max</arg>
 <doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-11-28T00:19:24.587382" elapsed="0.159305"/>
+<status status="PASS" start="2026-11-28T19:04:09.620885" elapsed="0.163367"/>
 </kw>
 <kw name="Sleep" owner="BuiltIn">
-<msg time="2026-11-28T00:19:29.747199" level="INFO">Slept 5 seconds.</msg>
+<msg time="2026-11-28T19:04:14.790303" level="INFO">Slept 5 seconds.</msg>
 <arg>5s</arg>
 <doc>Pauses execution for the given time.</doc>
-<status status="PASS" start="2026-11-28T00:19:24.746687" elapsed="5.000512"/>
+<status status="PASS" start="2026-11-28T19:04:09.790070" elapsed="5.000233"/>
 </kw>
 <kw name="Click Element" owner="SeleniumLibrary">
-<msg time="2026-11-28T00:19:29.748200" level="INFO">Clicking element 'id=nav-search-submit-button'.</msg>
+<msg time="2026-11-28T19:04:14.790303" level="INFO">Clicking element 'id=nav-search-submit-button'.</msg>
 <arg>id=nav-search-submit-button</arg>
 <doc>Click the element identified by ``locator``.</doc>
-<status status="PASS" start="2026-11-28T00:19:29.747199" elapsed="2.392102"/>
+<status status="PASS" start="2026-11-28T19:04:14.790303" elapsed="2.712203"/>
 </kw>
 <kw name="Close All Browsers" owner="SeleniumLibrary" type="TEARDOWN">
 <doc>Closes all open browsers and resets the browser cache.</doc>
-<status status="PASS" start="2026-11-28T00:19:32.140301" elapsed="3.007473"/>
+<status status="PASS" start="2026-11-28T19:04:17.503507" elapsed="2.309326"/>
 </kw>
-<status status="PASS" start="2026-11-28T00:19:14.034344" elapsed="21.113430"/>
+<status status="PASS" start="2026-11-28T19:03:58.305724" elapsed="21.507109"/>
 </test>
-<status status="PASS" start="2026-11-28T00:19:13.454192" elapsed="21.693582"/>
+<status status="PASS" start="2026-11-28T19:03:57.679248" elapsed="22.134571"/>
 </suite>
 <statistics>
 <total>
