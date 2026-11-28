@@ -27,7 +27,7 @@ pipeline{
       steps{
         bat '''
          cd /d "%WORKSPACE%\\Automation\\simulator"
-        pyhton -m robot test_2.robot'''
+        python -m robot test_2.robot'''
       }
       }
   }
