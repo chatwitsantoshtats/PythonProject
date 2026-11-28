@@ -18,7 +18,7 @@ pipeline{
     stage('Start Flask Appliaction'){
       steps{
         bat '''
-         cd /d "%WORKSPACE%\\Robot_API_Project\\testsr"
+          cd /d "%WORKSPACE%\\Automation\\simulator"
         start "FlaskApp" /B python New_app.py
         '''
       }
@@ -27,7 +27,8 @@ pipeline{
     stage('Execute API test'){
       steps{
         bat '''
-         cd /d "%WORKSPACE%\\Automation\\simulator"
+        
+         cd /d "%WORKSPACE%\\Robot_API_Project\\testsr"
         python -m robot test_2.robot'''
       }
       }
