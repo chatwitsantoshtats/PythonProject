@@ -7,7 +7,7 @@ pipeline{
     stage('Checkout'){
       steps{
         echo 'Fethcing Project from Github'
-        checkoput scm
+        checkout scm
       }
     }
     stage('Install Dependecies'){
