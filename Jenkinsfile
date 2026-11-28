@@ -6,7 +6,7 @@ pipeline{
   stages{
     stage('Checkout'){
       steps{
-        echo 'Fethcing Project from Github'
+        echo 'Fetching Project from Github'
         checkout scm
       }
     }
@@ -15,11 +15,11 @@ pipeline{
         bat 'python -m pip install -r requirements.txt'
       }
     }
-    stage('Starte Flask Appliaction'){
+    stage('Start Flask Appliaction'){
       steps{
         bat '''
          cd /d "%WORKSPACE%\\Automation\\simulator"
-        start "FlaskApp" /B pyhton New_app.py'''
+        start "FlaskApp" /B python New_app.py'''
       }
     }
 
