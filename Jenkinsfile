@@ -28,7 +28,7 @@ pipeline{
       steps{
         bat '''
         
-         cd /d "%WORKSPACE%\\Robot_API_Project\\testsr"
+         cd /d "%WORKSPACE%\\Robot_API_Project\\tests"
         python -m robot test_2.robot'''
       }
       }
