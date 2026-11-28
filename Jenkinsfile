@@ -12,7 +12,7 @@ pipeline{
     }
     stage('Install Dependecies'){
       steps{
-        bat 'python -m pip intall -r requirements.txt'
+        bat 'python -m pip install -r requirements.txt'
       }
     }
     stage('Starte Flask Appliaction'){
