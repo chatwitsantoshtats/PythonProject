@@ -1,4 +1,4 @@
-pipline{
+pipeline{
   agent any
   environment{
     APP_URL= 'http://127.0.0.1.1:5001'
@@ -17,13 +17,17 @@ pipline{
     }
     stage('Starte Flask Appliaction'){
       steps{
-        bat '''start "FlaskApp" /B pyhton New_app.py'''
+        bat '''
+         cd /d "%WORKSPACE%\\Automation\\simulator"
+        start "FlaskApp" /B pyhton New_app.py'''
       }
     }
 
     stage('Execute API test'){
       steps{
-        bat '''pyhton -m robot test_2.robot'''
+        bat '''
+         cd /d "%WORKSPACE%\\Automation\\simulator"
+        pyhton -m robot test_2.robot'''
       }
       }
   }
